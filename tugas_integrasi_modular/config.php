@@ -6,7 +6,7 @@ $config = [
     "host" => "localhost",
     "username" => "root",
     "password" => "",
-    "db_name" => "lab10_artikel"
+    "db_name" => "latihan_oop"
 ];
 
 // Base URL project
