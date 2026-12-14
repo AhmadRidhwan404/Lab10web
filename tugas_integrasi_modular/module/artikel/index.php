@@ -18,7 +18,7 @@ $result = $conn->query($sql);
 <a href="?">Beranda</a>
 
 <p>
-    <a href="<?= e(BASE_URL) ?>/artikel/tambah">
+    <a href="<?= e(BASE_URL) ?>/artikel/api-demo">
         + Tambah Artikel
     </a>
 </p>
